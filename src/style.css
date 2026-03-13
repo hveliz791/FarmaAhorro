@@ -1,0 +1,381 @@
+/* ===============================
+   VARIABLES DEL SISTEMA
+================================ */
+
+:root{
+  --app-bg:#f8fafc;
+  --app-card:#ffffff;
+  --app-border:rgba(148,163,184,.18);
+  --app-text:#0f172a;
+  --app-text-soft:#64748b;
+  --app-shadow:0 10px 24px rgba(15,23,42,.06);
+  --app-shadow-soft:0 6px 18px rgba(15,23,42,.04);
+  --app-radius:16px;
+  --app-radius-lg:18px;
+  --app-radius-sm:10px;
+}
+
+/* ===============================
+   RESET GENERAL
+================================ */
+
+body{
+  margin:0;
+  background:var(--app-bg);
+  color:var(--app-text);
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+}
+
+#app{
+  min-height:100vh;
+}
+
+/* ===============================
+   ELEMENTOS GENERALES
+================================ */
+
+.form-control,
+.form-select,
+.btn,
+.input-group-text{
+  border-radius:var(--app-radius-sm) !important;
+}
+
+.form-control,
+.form-select{
+  font-size:13px;
+}
+
+.alert{
+  border:none;
+  border-radius:var(--app-radius-sm);
+}
+
+.badge{
+  border-radius:999px;
+  padding:5px 8px;
+  font-size:11px;
+}
+
+.btn-xs{
+  font-size:11px;
+  padding:3px 7px;
+  line-height:1.2;
+  border-radius:8px !important;
+}
+
+.btn-close{
+  box-shadow:none;
+}
+
+/* ===============================
+   ESTRUCTURA BASE
+================================ */
+
+.app-page{
+  min-height:calc(100vh - 72px);
+  background:var(--app-bg);
+}
+
+.app-shell{
+  background:transparent;
+}
+
+.app-info{
+  margin-bottom:12px;
+}
+
+/* ===============================
+   TOPBAR / TITULOS
+================================ */
+
+.app-topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:14px;
+  gap:12px;
+}
+
+.app-topbar-actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.app-title{
+  font-size:22px;
+  font-weight:800;
+  color:var(--app-text);
+}
+
+.app-subtitle{
+  font-size:12px;
+  color:var(--app-text-soft);
+}
+
+/* ===============================
+   CARDS DEL SISTEMA
+================================ */
+
+.app-card{
+  background:var(--app-card);
+  border:1px solid var(--app-border);
+  border-radius:var(--app-radius-lg);
+  box-shadow:var(--app-shadow);
+  overflow:hidden;
+}
+
+.app-card-header{
+  padding:14px;
+  border-bottom:1px solid var(--app-border);
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.app-card-body{
+  padding:14px;
+}
+
+.app-inner-card{
+  background:linear-gradient(180deg,#ffffff,#f8fafc);
+  border:1px solid var(--app-border);
+  border-radius:var(--app-radius);
+  box-shadow:var(--app-shadow-soft);
+  overflow:hidden;
+}
+
+.app-inner-card-header{
+  padding:10px 12px;
+  border-bottom:1px solid var(--app-border);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.app-inner-card-body{
+  padding:12px;
+}
+
+.app-section-title{
+  font-size:14px;
+  font-weight:800;
+  color:var(--app-text);
+}
+
+/* ===============================
+   FILTROS / TOOLBARS
+================================ */
+
+.app-filters{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  align-items:end;
+}
+
+.app-filter-group{
+  min-width:180px;
+}
+
+/* ===============================
+   TABLAS
+================================ */
+
+.app-table{
+  margin-bottom:0;
+}
+
+.app-table thead th{
+  font-size:12px;
+  font-weight:700;
+  color:#475569;
+  white-space:nowrap;
+}
+
+.app-table tbody td,
+.app-table tfoot th{
+  font-size:13px;
+  vertical-align:middle;
+}
+
+/* ===============================
+   ESTADOS VACÍOS
+================================ */
+
+.app-empty-state{
+  min-height:220px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:var(--app-text-soft);
+}
+
+.app-empty-icon{
+  font-size:34px;
+  display:block;
+  margin-bottom:8px;
+  color:#94a3b8;
+}
+
+.app-empty-title{
+  font-size:15px;
+  font-weight:800;
+  color:#334155;
+}
+
+.app-empty-text{
+  font-size:12px;
+  max-width:280px;
+}
+
+.app-empty{
+  text-align:center;
+  padding:40px;
+  color:var(--app-text-soft);
+}
+
+.app-empty i{
+  font-size:32px;
+  display:block;
+  margin-bottom:8px;
+}
+
+/* ===============================
+   MODALES GLOBALES
+================================ */
+
+.app-modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(15,23,42,.45);
+  backdrop-filter:blur(4px);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+  padding:18px;
+}
+
+.app-modal{
+  background:white;
+  border-radius:18px;
+  width:95%;
+  max-width:460px;
+  max-height:92vh;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  border:1px solid var(--app-border);
+  box-shadow:0 24px 60px rgba(15,23,42,.22);
+}
+
+.app-modal-lg{
+  max-width:760px;
+}
+
+.app-modal-xl{
+  max-width:1100px;
+}
+
+.app-modal-header,
+.app-modal-footer{
+  padding:12px 14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.app-modal-header{
+  border-bottom:1px solid var(--app-border);
+}
+
+.app-modal-footer{
+  border-top:1px solid var(--app-border);
+}
+
+.app-modal-body{
+  padding:14px;
+  overflow:auto;
+}
+
+/* ===============================
+   TARJETAS DE SELECCIÓN
+================================ */
+
+.app-select-card{
+  width:100%;
+  text-align:left;
+  border:1px solid rgba(148,163,184,.18);
+  background:linear-gradient(180deg,#ffffff,#f8fafc);
+  border-radius:16px;
+  padding:14px;
+  transition:.18s ease;
+  box-shadow:0 6px 16px rgba(15,23,42,.04);
+}
+
+.app-select-card:hover{
+  transform:translateY(-2px);
+  border-color:rgba(37,99,235,.24);
+  box-shadow:0 12px 20px rgba(15,23,42,.07);
+}
+
+.app-select-card.active{
+  border-color:rgba(37,99,235,.45);
+  box-shadow:0 0 0 3px rgba(37,99,235,.10);
+  background:linear-gradient(180deg,#eff6ff,#f8fafc);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width:991.98px){
+  .app-topbar,
+  .app-card-header{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .app-topbar-actions{
+    width:100%;
+  }
+
+  .app-topbar-actions .btn{
+    flex:1;
+  }
+
+  .app-filters{
+    width:100%;
+  }
+
+  .app-filter-group{
+    width:100%;
+  }
+}
+
+@media (max-width:576px){
+  .app-title{
+    font-size:18px;
+  }
+
+  .app-subtitle{
+    font-size:11px;
+  }
+
+  .app-card-body,
+  .app-card-header,
+  .app-modal-header,
+  .app-modal-footer,
+  .app-modal-body,
+  .app-inner-card-body,
+  .app-inner-card-header{
+    padding:10px;
+  }
+}
